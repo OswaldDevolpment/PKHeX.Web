@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/aymeric-giraudet/PKHeX.Web#readme",
   "dependencies": {
-    "degit": "^2.8.4"
+    "degit": "^2.8.6"
   }
 }
